@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bir Şey Göstermek İstiyorum ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="kart">
+<div class="foto-container">
+
+    <img src="ben.jpeg" class="profil">
+
+    <div class="orta-kalp">💙</div>
+
+    <img src="o.jpeg" class="profil">
+
+</div>
+        <h1>Senin İçin Bir Sürprizim Var ✨</h1>
+
+        <p class="alt-yazi">
+            Hazırsan aşağıdaki butona tıkla 😊
+        </p>
+
+        <button class="btn" onclick="goster()">
+            Tıkla ❤️
+        </button>
+
+        <div id="mesaj" class="mesaj">
+    <span class="kalp">❤️</span>
+</div>
+
+    </div>
+
+    <script>
+function goster() {
+
+    document.getElementById("mesaj").innerHTML = `
+        <div class="sevgi-kutusu">
+            <div class="ust-kalp">💙</div>
+
+            <div class="satir1">
+                Seni
+            </div>
+
+            <div class="satir2">
+                Çok
+            </div>
+
+            <div class="satir3">
+                Seviyorummmm
+            </div>
+
+            <div class="alt-kalpler">
+                💙 ✨ 💙
+            </div>
+        </div>
+    `;
+
+    document.getElementById("mesaj").classList.add("goster");
+}
+</script>
+
+</body>
+
+</html>
